@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif; /* Sans-serif */
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f0f0f,#1c1c1c,#000);
+}
+
+.container{
+    width:420px;
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(0,0,0,0.7);
+    text-align:center;
+    border:1px solid #222;
+}
+
+h1{
+    color:#fff;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+input{
+    width:65%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #333;
+    background:#1a1a1a;
+    color:white;
+    outline:none;
+    transition:0.3s;
+}
+
+/* Hover + focus contrast */
+input:hover{
+    border-color:#00ffcc;
+}
+
+input:focus{
+    border-color:#00ffcc;
+    box-shadow:0 0 8px #00ffcc;
+}
+
+button{
+    padding:9px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+    margin:5px;
+}
+
+/* Add Button */
+button:nth-of-type(1){
+    background:#00ffcc;
+    color:black;
+}
+
+button:nth-of-type(1):hover{
+    background:#00cca3;
+}
+
+/* Delete All Button */
+button:nth-of-type(2){
+    background:#ff4d4d;
+    color:white;
+}
+
+button:nth-of-type(2):hover{
+    background:#cc0000;
+}
+
+/* List */
+ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+li{
+    background:#1a1a1a;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    border:1px solid #222;
+    transition:0.3s;
+}
+
+li:hover{
+    background:#222;
+}
+
+/* Delete button inside li */
+li button:first-of-type{
+    background:#ff4d4d;
+    color:white;
+    font-size:12px;
+}
+
+li button:first-of-type:hover{
+    background:#cc0000;
+}
+
+/* Edit button inside li */
+li button:last-of-type{
+    background:#00ffcc;
+    color:black;
+    font-size:12px;
+}
+
+li button:last-of-type:hover{
+    background:#00cca3;
+}
+
+hr{
+    border:1px solid #222;
+    margin:15px 0;
+}
