@@ -1,5 +1,12 @@
 // START
-
+const firebaseConfig = {
+  apiKey: "AIzaSyDOu1_xO_plS67-iqqNMSnT5Y_kkuhq1bU",
+  authDomain: "todoapp-6f6c5.firebaseapp.com",
+  projectId: "todoapp-6f6c5",
+  storageBucket: "todoapp-6f6c5.firebasestorage.app",
+  messagingSenderId: "595454955958",
+  appId: "1:595454955958:web:87deeee36b4fe237637117"
+};
 var userInput = document.getElementById("todoInput");
 
 function addTodo() {
